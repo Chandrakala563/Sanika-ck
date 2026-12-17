@@ -1,0 +1,2 @@
+This is my special note file.
+I am learning Git fetch and rebase
